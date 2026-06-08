@@ -1,0 +1,6 @@
+
+frontend/
+*.env
+.DS_Store
+dist/
+.vscode/
